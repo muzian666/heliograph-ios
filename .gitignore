@@ -1,0 +1,22 @@
+# Xcode / SwiftPM
+build/
+DerivedData/
+*.xcodeproj
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+.build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Local, never committed
+*.local.yml
+.env
+
+# Tool state
+.mimosa/
